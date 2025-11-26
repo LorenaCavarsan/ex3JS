@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Pokedéx</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="title">Pokédex</h1>
+
+    <div class="search-box">
+        <input id="pokemon-input" type="text" placeholder="Digite o nome ou ID...">
+        <button id="search-button">Buscar</button>
+    </div>
+
+    <div id="pokemon-info" class="pokemon-card details-card"></div>
+
+    <h2>Histórico de Buscas</h2>
+    <li id="history-list" ></li>
+
+    <h2>Lista de Pokémons</h2>
+    <div id="pokemon-list" class="list-container"></div>
+
+    <button id="load-more-button">Carregar mais</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

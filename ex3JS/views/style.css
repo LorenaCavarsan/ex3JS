@@ -1,0 +1,197 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #f4f4f4;
+}
+
+.title {
+    margin: 20px 0;
+}
+
+.search-box {
+    margin-bottom: 50px;
+}
+
+/* ---- CARDS ---- */
+
+.pokemon-card {
+    width: 450px;
+    background: white;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 12px;
+    display: inline-block;
+    transition: .3s;
+    cursor: pointer;
+
+    flex-grow: 1;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.details-card {
+    width: 300px;
+    margin: 2px auto;
+}
+
+/* Card em modo detalhado */
+.active-details {
+    padding: 20px;
+    color: white;
+}
+
+/* Corrige imagem */
+.detail-img {
+    width: 150px;
+    height: 150px;
+}
+
+/* ---- TIPOS (cores principais) ---- */
+
+.type-fire      { background: #FF8C00; }
+.type-water     { background: #1E90FF; }
+.type-grass     { background: #4CAF50; }
+.type-electric  { background: #FFD700; color: black; }
+.type-ice       { background: #A0E7FF; color: black; }
+.type-fighting  { background: #C9302C; }
+.type-poison    { background: #A040A0; }
+.type-ground    { background: #E0C068; color: black; }
+.type-flying    { background: #A890F0; }
+.type-psychic   { background: #FF5599; }
+.type-bug       { background: #A8B820; }
+.type-rock      { background: #B8A038; }
+.type-ghost     { background: #705898; }
+.type-dark      { background: #4B4B4B; }
+.type-dragon    { background: #7038F8; }
+.type-steel     { background: #B8B8D0; color: black; }
+.type-fairy     { background: #F4BDC9; color: black; }
+.type-normal    { background: white; color: black;}
+
+
+/* Botão de fechar */
+.close-details-button {
+    margin-top: 10px;
+    padding: 8px 14px;
+    background: #222;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+
+
+
+/* ---- ESTILO DO BOTÃO COM IMAGEM ---- */
+button {
+    position: relative;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 20px;
+    width: 100%;
+    height: 100px;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    background-size: cover; /* Garantir que a imagem cubra toda a área do botão */
+    background-position: center; /* Centraliza a imagem dentro do botão */
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center; /* Garante que o conteúdo do botão fique centralizado */
+    overflow: hidden; /* Garante que nada ultrapasse os limites do botão */
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+/* ---- DEFINIR O BACKGROUND DA IMAGEM DO BOTÃO ---- */
+
+/* FIRE (Fogo) */
+button.fire {
+    background-image: url('https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png'); /* Pokémon do tipo Fogo */
+}
+
+/* WATER (Água) */
+button.water {
+    background-image: url('https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png'); /* Pokémon do tipo Água */
+}
+
+/* GRASS (Grama) */
+button.grass {
+    background-image: url('https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png'); /* Pokémon do tipo Grama */
+}
+
+/* ELECTRIC (Elétrico) */
+button.electric {
+    background-image: url('https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png'); /* Pokémon do tipo Elétrico */
+}
+
+/* ICE (Gelo) */
+button.ice {
+    background-image: url('https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/87.png'); /* Pokémon do tipo Gelo */
+}
+
+/* FIGHTING (Lutador) */
+button.fighting {
+    background-image: url('https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/68.png'); /* Pokémon do tipo Lutador */
+}
+
+/* POISON (Venenoso) */
+button.poison {
+    background-image: url('https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/19.png'); /* Pokémon do tipo Venenoso */
+}
+
+/* GROUND (Terra) */
+button.ground {
+    background-image: url('https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png'); /* Pokémon do tipo Terra */
+}
+
+/* FLYING (Voador) */
+button.flying {
+    background-image: url('https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/18.png'); /* Pokémon do tipo Voador */
+}
+
+/* PSYCHIC (Psíquico) */
+button.psychic {
+    background-image: url('https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/65.png'); /* Pokémon do tipo Psíquico */
+}
+
+/* BUG (Inseto) */
+button.bug {
+    background-image: url('https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/13.png'); /* Pokémon do tipo Inseto */
+}
+
+/* ROCK (Pedra) */
+button.rock {
+    background-image: url('https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png'); /* Pokémon do tipo Pedra */
+}
+
+/* GHOST (Fantasma) */
+button.ghost {
+    background-image: url('https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/92.png'); /* Pokémon do tipo Fantasma */
+}
+
+/* DARK (Sombrio) */
+button.dark {
+    background-image: url('https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png'); /* Pokémon do tipo Sombrio */
+}
+
+/* DRAGON (Dragão) */
+button.dragon {
+    background-image: url('https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/149.png'); /* Pokémon do tipo Dragão */
+}
+
+/* STEEL (Aço) */
+button.steel {
+    background-image: url('https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/101.png'); /* Pokémon do tipo Aço */
+}
+
+/* FAIRY (Fada) */
+button.fairy {
+    background-image: url('https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/35.png'); /* Pokémon do tipo Fada */
+}
